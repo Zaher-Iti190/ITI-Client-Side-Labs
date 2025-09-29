@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+
+
+<html>
+
+<head>
+<meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+
+    <form method="post">
+      <label for="first-name">first Name</label>
+      <input
+        type="text"
+        id="first-name"
+        name="first-name"
+        placeholder="Mahmoud"
+      />
+      
+      <br>
+      <br>
+
+
+      <label for="last-name">Last Name</label>
+      <input
+        type="text"
+        id="last-name"
+        name="last-name"
+        placeholder="Zaher"
+      />
+      
+      <br>
+      <br>
+
+      <label for="email">Email</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="enter your Email"
+      />
+
+      <br>
+      <br>
+
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="enter your password"
+        minlength="5"
+        maxlength="10"
+        
+      />
+
+      <br>
+      <br>
+
+      <label for="password">Repeat Password</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="repeat your password"
+        minlength="5"
+        maxlength="10"
+      />
+     
+      <br>
+      <br>
+
+      <label for="birthdate">Enter your Birthdate:</label>
+    <input type="date" id="birthdate" name="birthdate">
+
+      <br>
+      <br>
+
+    <fieldset>
+        <legend>Gender</legend>
+        <input type="radio" name="Gender" id="gender-male" value="male" />
+        <label for="gender-male">Male</label>
+        <input type="radio" name="Gender" id="gender-female" value="female" />
+        <label for="gender-female">Female</label>
+        <input type="radio" name="Gender" id="other" value="Other" />
+        <label for="other">Other</label>
+    </fieldset>
+
+      <br/>
+      <br/>
+      
+      <label for="imageUpload">Select an image:</label>
+      <input type="file" id="imageUpload" accept="image/*">  
+      <button type="submit">Upload</button>
+
+      <br/>
+      <br/>
+
+    <fieldset>
+        <legend>Faculty</legend>
+        <label for="faculty">Select ur faculty</label>
+        <select id="faculty-select" name="faculty">
+        <option >Faculty of Arts</option>
+        <option >Faculty of Science</option>
+        <option >Faculty of Engineering</option>
+        <option >Faculty of Nursing</option>
+        </select>
+    </fieldset>
+    
+    <br>
+    <br>
+
+    <fieldset>
+        <legend>Interests</legend>
+        <label for="interests">Select ur faculty</label>
+        <select id="faculty-select" name="faculty">
+        <option >Programming</option>
+        <option >Reading</option>
+        <option >Swimming</option>
+
+        </select>
+    </fieldset>
+
+    <fieldset>
+        <legend>About</legend>
+        <textarea rows="5" cols="50">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem recusandae facere rem aliquam autem suscipit, itaque fugiat excepturi aliquid delectus.</textarea>
+    </fieldset>
+    </form>
+
+    <div class="tacbox">
+    <input id="checkbox" type="checkbox" />
+    <label for="checkbox"> I agree to these <a href="#">Terms and Conditions</a>.</label>
+    </div>
+
+    <br>
+    <br>
+
+    <a href="Thankyou.html">
+        <button type="submit">Submit</button>
+    </a>
+    <button type="reset">Reset</button>
+
+    
+</body>
+
+</html>
