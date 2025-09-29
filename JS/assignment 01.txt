@@ -1,0 +1,162 @@
+
+
+JavaScript Assignment – Lecture 1 
+Instructions: Answer all questions. Write code where required and explain your answers clearly.
+
+
+
+Part 1: Variables and Scope
+
+1. Explain how var works in JavaScript. What is variable hoisting? Give a code example.
+
+  var declares a global or function scope variables.
+  variable hoisting means excuting the variable's declaration statements first, e.g. 
+  console.log(x);
+  var x;
+  This means that the interpreter sees x in console.log line (but not its value, so, it logs undefined).
+
+
+2. What is the scope of a variable declared with var inside a function? What about inside a block (e.g., an if statement)?
+
+ function-scope. If inside a block it becomes a global-scope.
+
+3. List all JavaScript primitive types in ES5. Give an example of each.
+
+   number, string, boolean, null, undefined
+   var x = 5; var a = "a"; var a = true; var a = null; var a = undefined;     
+
+4. What is the difference between a primitive type and an object type? Give an example where this difference is important.
+
+	primitive types: are indivisible. 
+	object types: may be a composite of other primitive types.
+
+
+
+5. Create a number, string, and boolean using both literal and constructor syntax. Show the difference in their types using typeof.
+
+	var num = 5; var state = true; 
+	var num = Number(5); var state = Boolean(false);
+	typeof num -> number,   typeof state -> boolean
+
+
+6. Why is it generally recommended to use literals instead of constructors for primitive types?
+
+	literals for ease of use and excution time is faster.
+
+7. Given the following code, what will be the output? Explain why.
+
+	var x = 123.4567;
+	console.log(x.toFixed(2));   -> 123.46   (approximated [5 turns to 6] then returns only 2 decimal points) - returns string type 
+	console.log(x.toPrecision(4)); -> 123.5  (returned a string represents the number to the 4th significant) - returns string type 
+
+8. What is NaN? How can you check if a value is NaN? Give an example.
+
+	NaN: Not a Number is  aprimitive type in JS.
+	isNaN(number). e.g. isNaN(4) -> false
+
+9. What is the difference between parseInt, parseFloat, and Number? Give an example for each.
+
+	parseIn: Parses a string and returns an integer. e.g. parseInt("25.14") -> 25
+	parseFloat: Parses a string and returns a floating-point number. e.g. parseFloat("25.14") -> 25.14
+	Number:Is a constructor used as a function to convert various types to their numeric representation. e.g. Number("25.14") -> 25.14
+
+
+10. What is the difference between implicit and explicit type casting? Give an example of each.
+
+	Implicit: means not directly (automatic) converting/casting from type to type. e.g. var x = "123" + 678;  -> x = "123678"
+	Explicit: means directly converting/casting from type to type. e.g. parseInt("25.14") -> 25
+
+
+11. What will be the result and type of the following expressions? Explain your answer.
+	
+	- true + 5   -> 6         (true gets converted to 1 + 5).
+	- "10" - 2   -> 8         ("10" gets converted to numeric 10. So, 10 - 2).
+	- 12 - "1a"  -> NaN       ("1a" is not a valid numeric string, so Number("1a") returns NaN. And any arithmatic operation with NaN results NaN).
+	- 5 / 0      -> infinity  (JS philosophy).
+	- 5 + undefined -> NaN    (any arithmatic operation with undefined results in NaN due to undefined itself).
+
+12. What will be logged to the console in the following code? Explain each step.
+	
+	var a = "15.5";
+	var b = +a;                -> explicit casting (explicit type coercion).
+	console.log(b, typeof b);  -> 15.5 'number'
+		
+
+13. What will be the output of:
+
+	var result = 20 > true < 5 == 1;
+	console.log(result);    		-> true
+	Explain why.				-> (20 > 1 < 5) ==  1   
+							1	- > 1
+ 
+
+14. Write a function that takes a string and returns true if it can be converted to a valid number, and false otherwise.
+
+	function convertable(str){
+		var res = Number(str);
+		return !isNaN(res);
+	};
+	convertable("25.5");  -> true
+	convertable("25.5a"); -> false
+
+
+15. Write a program that prints all numbers from 1 to 20 using a while loop.
+	
+	var i = 1;
+	while (i < 20){
+		console.log(i);
+		i += 1;
+	};
+
+
+16. Write a program that asks the user to enter numbers until they enter 0, using a do...while loop. After the loop ends, 
+    print the sum of all entered numbers (excluding 0).
+	
+	var arr = [];
+	do{
+		var input = prompt("Enter a number:");
+		if (input != null){
+			arr.push(Number(input));
+		}
+	}while(input != 0);
+    	var sum = 0;
+   	 for (var i=0; i<arr.length; i++){
+    	    sum += arr[i];
+   	 };
+   	 console.log(sum);
+
+
+
+17. Write a program that takes a number from 1 to 7 and prints the corresponding day of the week using a switch statement. 
+    Use a for loop to test your program with all numbers from 1 to 7.
+
+var daysOfWeek = [ "Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+var userInput = prompt("Enter number between 1 to 7:");
+var userInputInt = Number(userInput); 
+switch (userInputInt){
+    case 1:
+        console.log(daysOfWeek[userInputInt-1]);
+        break;
+    case 2:
+        console.log(daysOfWeek[userInputInt-1]);
+        break;
+    case 3:
+        console.log(daysOfWeek[userInputInt-1]);
+        break;
+    case 4:
+        console.log(daysOfWeek[userInputInt-1]);
+        break;
+    case 5:
+        console.log(daysOfWeek[userInputInt-1]);
+        break;
+    case 6:
+        console.log(daysOfWeek[userInputInt-1]);
+        break;
+    case 7:
+        console.log(daysOfWeek[userInputInt-1]);
+        break;
+    default:
+        console.log("Not a valid number!!");
+        break;        
+};
+

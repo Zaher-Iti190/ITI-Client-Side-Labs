@@ -1,0 +1,51 @@
+
+.input-group{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    margin: auto;
+    padding: 50px 50px;
+}
+
+input, button {
+    padding: 12px 12px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#list-visual{
+    display: flex;
+    align-items: center;
+    padding: 15px 15px;
+}
+#visual-container{
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    padding: 20px 20px;
+}   
+
+.node{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: white;
+    background-color: rgb(4, 59, 91);
+    border: 1px solid #000;
+    font-size: 25px;
+}
+
+
+.arrow{
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    width: 50px;
+    font-size: 25px;
+}
