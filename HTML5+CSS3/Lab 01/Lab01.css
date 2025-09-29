@@ -1,0 +1,106 @@
+
+* { 
+  box-sizing: border-box; 
+}
+
+:root {
+    --primary: #033db8;
+    --secondary: #0dd092;
+    --dark: #0c111a;
+  }
+
+  body {
+    margin: 0;
+    padding: 50px;
+  }
+  
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .card {
+    flex: 1 1 260px;   /* grow, shrink, min-width */
+    box-shadow: #0c111a;
+  }
+  
+  .card-header {
+    height: 150px;
+    /* background: bg-color bg-image position/bg-size bg-repeat bg-origin bg-clip bg-attachment; */
+    background: no-repeat center/cover;
+  }
+  
+  .photo  .card-header {
+    background-image: url("assets/img.png");
+  }
+  
+  .linear .card-header {
+    background-image: linear-gradient(150deg, #051d50, #156fdd);
+  }
+  
+  .radial .card-header {
+    background-image: radial-gradient(circle at 50% 50%, #bbf7d0, rgb(2, 94, 48));
+  }
+  
+  .radial:hover {
+    transform: scale(0.96);          
+    /* box-shadow: [inset] <offset-x> <offset-y> <blur-radius> <spread-radius> <color>; */
+    box-shadow: 0px 30px 50px rgba(0, 38, 226, 0.25); 
+  }
+
+  .card-body {
+    padding: 20px 10px 20px;
+  }
+  
+  .card-title {
+    margin: 0 auto;
+    transition: color .40s ease;
+  }
+  
+  .card-desc {
+    padding-top: 10px;
+    margin: 0 0 14px;
+    color: #343941;
+    line-height: 1.5;
+  }
+  
+  .card-btn {
+    display: inline-flex;
+    background: rgba(8, 8, 201, 0.86);
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 12px;
+  }
+  
+  .btn-alt {
+    background: transparent;
+    color: rgb(6, 28, 225);
+    border: 2px solid blue;
+  }
+  
+  .flex-box {
+    height: 50px;
+    margin-top: 20px;
+    border: 7px solid #118a3d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0fdf4;
+    transition: transform .4s ease;
+  }
+  
+  .card:hover .card-title { color: rgb(8, 214, 63); }
+  .card:hover .card-btn { transform: scale(1); background: #1e40af; }
+  .card:hover .card-desc { opacity: .50; }
+  
+  .photo:hover .card-header {
+    transform: translateY(-6px) rotate(2deg);
+  }
+  
+  .linear:hover .flex-box {
+    transform: skew(6deg,3deg )
+}

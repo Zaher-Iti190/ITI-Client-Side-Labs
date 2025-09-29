@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.navbar{
+    display: flex;
+    gap:50px;
+    background-color:white;
+    height: 8vh;
+}
+.navbar .logo{
+    padding: 20px 8px;
+}
+.navbar .navbar-btns{
+    display: flex;
+    justify-content: space-around;
+    font-size: larger;
+    font-weight: bolder;
+    width: 80%;
+    height: 80px;
+    align-items: center;
+}
+
+
+
+.landing{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(242, 241, 241);
+    height: 80vh;
+    margin: 0px 10px;
+}
+
+.landing-1st-level{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+}
+
+.landing-1st-level .P{
+    padding-top: 10px ;
+    width: 70%;
+    font-size: larger;
+    animation: textColorChange 2s infinite alternate ease-in-out;
+}
+
+
+@keyframes textColorChange {
+      0% {
+        color: blue;
+      }
+      50% {
+        color: red;
+      }
+      100% {
+        color: green;
+      }
+    }
+
+
+.landing-1st-level .P:hover {
+    transform: scale(1.1);
+    color: rgba(255, 35, 1, 0.902);
+}
+.landing-1st-level .shop-btn:hover{
+    transform: scale(1.015);
+    color: rgba(255, 47, 15, 0.969);
+    background-color: rgb(57, 56, 56);
+}
+
+
+
+.landing img{
+    height: 100%;
+}
+
+.landing-1st-level .shop-btn{
+    background-color: rgb(136, 139, 220);
+
+    padding: 12px 25px;
+    color: black;
+    font-size: larger;
+    animation: backgroundColorChange 3s infinite alternate ease-in-out;
+}
+
+@keyframes backgroundColorChange {
+      0% {
+        background-color: blue;
+      }
+      50% {
+        background-color: red;
+      }
+      100% {
+        background-color: green;
+      }
+    }
+
+.new-arrivals-heading{
+    margin-top: 60px;
+}
+
+.new-arrivals-cards{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    /* gap: 10px 10px; */
+}
+.new-arrivals-heading{
+    padding: 20px;
+}
+.new-arrivals-cards .item-header{
+    font-size: large;
+    text-align: center;
+}
+.new-arrivals-cards .item-price{
+    text-align: center;
+    font-weight: bold;
+    margin-top: 8px;
+    color: red;
+}
+
+.new-arrivals-cards-card-one:hover{
+    transform: scale(1.03);
+}
+.new-arrivals-cards-card-one{
+  transition: transform 0.5s ease-in-out;
+}
+.new-arrivals-cards-card-two:hover{
+    transform: scale(1.03);
+}
+.new-arrivals-cards-card-two{
+  transition: transform 0.5s ease-in-out;
+}
+.new-arrivals-cards-card-three:hover{
+    transform: scale(1.03);
+}
+.new-arrivals-cards-card-three{
+  transition: transform 0.5s ease-in-out;
+}
+
+
+
+
+.gallary{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.gallary-cards{
+    display: flex;
+    gap: 10px;
+}
+.gallary-cards-card-one{
+    flex-basis: 50%;
+}
+.gallary-cards-card-two{
+    flex-basis: 25%;
+}
+.gallary-cards-card-three{
+    flex-basis: 25%;
+}
+img{
+    width: 100%;
+}
+
+
+.gallary-cards-card-one:hover{
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+.gallary-cards-card-one {
+  transition: transform 0.5s ease-in-out;
+}
+.gallary-cards-card-two:hover{
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+.gallary-cards-card-two {
+  transition: transform 0.5s ease-in-out;
+}
+.gallary-cards-card-three:hover{
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+.gallary-cards-card-three {
+  transition: transform 0.5s ease-in-out;
+}
